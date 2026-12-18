@@ -1,21 +1,52 @@
-# CNN Algorithm Visualizer
+# CNN Visualizer – Image Classification Experiments
 
-An academic computer-vision project exploring image classification with Convolutional Neural Networks (CNNs).
+An academic computer-vision notebook containing introductory image-classification experiments with convolutional neural networks and transfer learning.
 
-## Project overview
+## What is in the notebook
 
-The repository currently includes a Jupyter notebook, `CNN3.ipynb`, containing the project implementation. The project explores how a CNN can learn image features and classify input images.
+The main notebook is [`CNN3.ipynb`](./CNN3.ipynb). It includes:
 
-## Repository contents
+- A cats-versus-dogs image-classification experiment.
+- An InceptionV3-based transfer-learning workflow with a new classification head.
+- Image augmentation using Keras `ImageDataGenerator`.
+- Model checkpointing and training-accuracy/loss plots.
+- A second two-class image-classification experiment using InceptionV3.
+- A separate Grad-CAM demonstration built with a pretrained Xception model.
 
-- [CNN3.ipynb](./CNN3.ipynb) — notebook containing the implementation and experiments.
+The Grad-CAM demonstration uses Xception; it should not be interpreted as a visualization of the separately trained InceptionV3 classifiers.
 
-## How to explore
+## Main technologies
 
-1. Open the notebook in GitHub to review the code and saved outputs.
-2. To execute it locally, use Jupyter Notebook or JupyterLab.
-3. Install the Python packages imported by the notebook in your environment before running its cells.
+- Python
+- TensorFlow / Keras
+- NumPy
+- Matplotlib
+- Jupyter / Google Colab
 
-## Technical documentation to add
+## Running the notebook
 
-For a fully reproducible project report, document the dataset and its source, preprocessing steps, train/validation/test split, model architecture, training configuration, evaluation metrics, sample predictions, and known limitations. These details should be taken from the actual notebook and experiment outputs.
+The notebook was authored for Google Colab and uses paths such as `/content/`. It expects image datasets and sample images to be available in the locations referenced by the cells.
+
+1. Open the notebook in GitHub or use the Colab link at the top of the notebook.
+2. Obtain the relevant datasets from a legitimate source and review their terms of use.
+3. Update the dataset download and extraction cells. The saved output for the initial cats-versus-dogs Dropbox download shows that the response was HTML rather than a usable ZIP archive.
+4. Update local dataset and image paths to match your environment.
+5. Install compatible TensorFlow/Keras and supporting packages, then execute the notebook from the beginning.
+
+## Evaluation status and limitations
+
+The notebook contains training logs and training-accuracy plots. These are **not equivalent to independently measured validation or test performance**. The recorded training workflows use a limited number of steps per epoch, and the callbacks monitor training accuracy. The notebook therefore does not currently establish generalization performance or a production-ready model.
+
+Before using this as a portfolio-quality ML project, the experiments should be updated to include:
+
+- Reproducible dataset acquisition and documented data provenance.
+- Explicit train, validation and test splits.
+- Appropriate preprocessing and leakage checks.
+- Validation-based checkpointing and early stopping.
+- Accuracy, precision, recall, F1-score and confusion matrix on held-out data.
+- Clear class definitions, ethical considerations and limitations.
+- Reproducible dependency versions and execution instructions.
+
+## Academic context
+
+This repository preserves an academic learning project. The README documents what is present in the notebook and identifies work needed to make the experiments easier to reproduce and evaluate.
