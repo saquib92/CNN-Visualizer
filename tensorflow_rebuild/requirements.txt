@@ -1,0 +1,7 @@
+tensorflow>=2.16
+tensorflow-datasets
+kagglehub
+scikit-learn
+numpy
+matplotlib
+Pillow
