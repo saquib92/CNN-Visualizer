@@ -50,3 +50,10 @@ Before using this as a portfolio-quality ML project, the experiments should be u
 ## Academic context
 
 This repository preserves an academic learning project. The README documents what is present in the notebook and identifies work needed to make the experiments easier to reproduce and evaluate.
+
+
+## Additional notebook: TensorFlow learning rebuild
+
+A separate educational rebuild is available in [`tensorflow_rebuild/`](./tensorflow_rebuild/). It trains compact CNNs for Cats vs. Dogs and for the UTKFace dataset's binary labels, with explicit training/validation/test splits and held-out evaluation.
+
+This rebuild is **not the original 2022 team implementation**. Its notebook is committed without training outputs, so no accuracy claim is made for this version until it is run and evaluated. The historical paper-reported 95% and 87% figures belong to the original project report, not this rebuild. The UTKFace task predicts dataset labels only and is not a measure of gender identity.
